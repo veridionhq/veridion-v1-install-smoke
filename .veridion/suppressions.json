@@ -1,4 +1,20 @@
 {
   "schema_version": 1,
-  "suppressions": []
+  "suppressions": [
+    {
+      "exception_id": "AR-SMOKE-001",
+      "status": "approved",
+      "finding_type": "dependency",
+      "package_name": "urllib3",
+      "package_version": "1.25.8",
+      "reason_type": "accepted_risk",
+      "reason": "temporary install-smoke exception to validate accepted-risk governance",
+      "owner": "platform-security",
+      "approved_by": "security-owner",
+      "ticket": "SEC-SMOKE-001",
+      "created_at": "2026-05-29T00:00:00Z",
+      "reviewed_at": "2026-05-29T00:30:00Z",
+      "expires_on": "2026-06-30"
+    }
+  ]
 }
