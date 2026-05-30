@@ -5,7 +5,7 @@ This repo is configured for Veridion v1 dependency-risk governance.
 Repo: veridionhq/veridion-v1-install-smoke
 Service: install-smoke-payments
 Team: platform
-Action ref: veridionhq/veridion@v1.0.2
+Action ref: veridionhq/veridion@v1.0.3
 
 ## What This Install Does
 
