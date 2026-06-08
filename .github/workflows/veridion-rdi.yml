@@ -120,7 +120,7 @@ jobs:
 
       - name: Run Veridion RDI
         id: run-rdi
-        uses: veridionhq/veridion@v1.0.3
+        uses: veridionhq/veridion@develop
         with:
           diff-path: pr.diff
           reports: |
